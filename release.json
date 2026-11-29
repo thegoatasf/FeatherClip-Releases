@@ -1,18 +1,18 @@
 {
-  "version": "2.21.6",
-  "display_version": "2.21.6",
-  "source_commit": "6c467fc29135b5c9ab7ed855ad179b0e4b3198c6",
+  "version": "2.21.7",
+  "display_version": "Beta 1.0.1 hotfix (2.21.7)",
+  "source_commit": "c29caa3fcb0f4da2fc46f0de57759342da33b4f2",
   "prune_older_releases": false,
   "artifacts": [
     {
       "file": "FeatherClip-Mac-AppleSilicon.dmg",
-      "sha256": "11a0e46e9a8b6e6385bfdfa84993cb2a6e1ba8e4d90ac8ce78e29bd7fc056025",
-      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1431467504/338ae396-a3fa-426b-9cf1-16e91a2be4f9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-29T06%3A49%3A26Z&rscd=attachment%3B+filename%3DFeatherClip-Mac-AppleSilicon.dmg.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-29T05%3A49%3A05Z&ske=2026-11-29T06%3A49%3A26Z&sks=b&skv=2018-11-09&sig=SJgqAxafQdLP3N2xPqdnpA35xaTXkshkSMvgQX7XNTI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTkzMjU0MSwibmJmIjoxNzk1OTMyMjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zuiSGDxx0T1I_AVGXExuaLeBQHMT4_BKuZINzFkXd3Q&response-content-disposition=attachment%3B%20filename%3DFeatherClip-Mac-AppleSilicon.dmg.zip&response-content-type=application%2Foctet-stream"
+      "sha256": "efc81c0aa014522d78c5b97664bde5b9932d1dcbe993b7f40aa65cb84845dd9c",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1431467504/742bf7bd-4e58-4d39-a0e8-4eb5f0b77890?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-29T07%3A23%3A11Z&rscd=attachment%3B+filename%3DFeatherClip-Mac-AppleSilicon.dmg.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-29T06%3A22%3A49Z&ske=2026-11-29T07%3A23%3A11Z&sks=b&skv=2018-11-09&sig=w%2BAeQPMInCUZc0%2BOvVrYZSelCMQS1Zkk8FbcwCpLmDY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTkzMzkxOSwibmJmIjoxNzk1OTMzNjE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3QCp6GYJ-qroOFPojeQnf4aqRqQr4hihRW9jgvSS9w8&response-content-disposition=attachment%3B%20filename%3DFeatherClip-Mac-AppleSilicon.dmg.zip&response-content-type=application%2Foctet-stream"
     },
     {
       "file": "FeatherClip-Windows-Setup.exe",
-      "sha256": "1d8be72e29c68ac3078b8b6ce5bb4d509adb2b560b27483b009d0930e2e4ea4d",
-      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1431467504/b1420de6-4c73-4960-bdec-c07d91308c74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-29T06%3A46%3A30Z&rscd=attachment%3B+filename%3DFeatherClip-Windows-Setup.exe.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-29T05%3A46%3A29Z&ske=2026-11-29T06%3A46%3A30Z&sks=b&skv=2018-11-09&sig=FSibVgnMgR4LoYACZW%2B2iYD%2BP7GGlYc981dTTSkkTIw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTkzNDA0MSwibmJmIjoxNzk1OTMyMjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.muPKIGO6uH3Ec7reZDlU1EfK14HNvUY05JvbQNiP1WA&response-content-disposition=attachment%3B%20filename%3DFeatherClip-Windows-Setup.exe.zip&response-content-type=application%2Foctet-stream"
+      "sha256": "fae345e5476a971b1134a4aa7b6b7158b3bf99862edbab9425d95a620ce4d9e4",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1431467504/8556ce5c-7aa0-440b-abd0-31811fcfece0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-29T07%3A14%3A34Z&rscd=attachment%3B+filename%3DFeatherClip-Windows-Setup.exe.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-29T06%3A13%3A41Z&ske=2026-11-29T07%3A14%3A34Z&sks=b&skv=2018-11-09&sig=NcX3QEq8AgaLgmXN6yd8AZMAiW6584ZdA8GG5tIXL%2Fk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTkzNTQxOSwibmJmIjoxNzk1OTMzNjE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.joGL0-to8-t4nj-MKRLNDFpLN3UQtcdDncs1xZi9xok&response-content-disposition=attachment%3B%20filename%3DFeatherClip-Windows-Setup.exe.zip&response-content-type=application%2Foctet-stream"
     }
   ]
 }

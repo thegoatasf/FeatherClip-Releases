@@ -1,5 +1,3 @@
-- Add clips from the library and arrange them on one timeline.
-- See pending cuts and microphone waveforms, and step through footage one frame at a time.
-- Export half-speed and quarter-speed ramps with motion interpolation at 60, 120 or 240 FPS.
-- Mark In and Out to export a test section with your cuts and effects while keeping the editor open.
-- Windows keeps clipping armed during temporary encoder stalls and resumes when frames return.
+Beta 1.0.1 hotfix
+- Add, drag and remove velocity keyframes on Windows and Mac. Set speeds from ¼× to 4× with smooth transitions between points.
+- In/Out test exports use the same speed curve as the full edit.
