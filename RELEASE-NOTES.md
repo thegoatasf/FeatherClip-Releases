@@ -1,4 +1,5 @@
 Beta 1.0.1 hotfix
-- Clipping stays armed after a capture or startup failure and reconnects to the selected source. Stop cancels retries. Recovery never saves clips automatically.
-- Windows keeps recording through encoder lag and temporarily unavailable audio devices. Available audio sources keep recording while missing devices are retried.
-- macOS retries interrupted capture and can record video when microphone access is denied.
+- On Mac, choose a microphone or playback device, capture one app's audio, and adjust microphone noise reduction, volume, and audio sync.
+- Mac capture settings now include game windows, resolution presets, image fit, encoder quality, and HDR correction. Save your choices in a profile.
+- The Mac library and editor now include preview grids and lists, clip actions, and a filmstrip timeline for trims and cuts.
+- On both platforms, opening the encoder picker checks availability automatically. Settings now have one Profiles button.
